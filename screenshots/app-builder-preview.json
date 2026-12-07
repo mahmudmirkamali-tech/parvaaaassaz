@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "همراه پرواز",
+      "hasCanvas": false,
+      "bodyTextLen": 588,
+      "bodyTextHash": "627ea8e020f732c1f931a349506c66361d8bf2699931703564152b5e24a51f8e",
+      "bodyTextPrefix": "همراه پرواز دو دوست، یک مأموریت خانه غذا حساب پرواز رشد شکیلا مح",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "همراه پرواز",
+      "hasCanvas": false,
+      "bodyTextLen": 568,
+      "bodyTextHash": "d1735a3288cf96d9c2cafa652c32a2f3b1790516255c60669c64f69a9415593c",
+      "bodyTextPrefix": "همراه پرواز شکیلا محمود دوشنبه · ۱۴۰۵/۹/۱۶ سلام شکیلا شما زن و ش",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
