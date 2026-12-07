@@ -25,6 +25,9 @@ type State = {
   shop: ShopItem[];
   journal: Journal[];
   agreements: Agreement[];
+  weekHome: Parent[];
+  checks: Record<string, boolean>;
+  chat: { role: "user" | "assistant"; content: string }[];
   setMe: (me: Parent) => void;
   setTab: (tab: Tab) => void;
   setMood: (n: number) => void;
@@ -39,6 +42,9 @@ type State = {
   addJournal: (j: Omit<Journal, "id" | "date"> & { date?: string }) => void;
   toggleAgreement: (id: string) => void;
   addAgreement: (text: string) => void;
+  setWeekHome: (day: number, who: Parent) => void;
+  toggleCheck: (key: string) => void;
+  pushChat: (role: "user" | "assistant", content: string) => void;
 };
 
 export const useFamily = create<State>()(
@@ -53,6 +59,9 @@ export const useFamily = create<State>()(
       shop: SEED_SHOP,
       journal: SEED_JOURNAL,
       agreements: SEED_AGREEMENTS,
+      weekHome: ["shakila", "shakila", "mahmoud", "shakila", "mahmoud", "shakila", "shakila"],
+      checks: {},
+      chat: [],
       setMe: (me) => set({ me }),
       setTab: (tab) => set({ tab }),
       setMood: (mood) => set({ mood }),
@@ -82,6 +91,15 @@ export const useFamily = create<State>()(
         })),
       addAgreement: (text) =>
         set((s) => ({ agreements: [...s.agreements, { id: uid(), text, on: true }] })),
+      setWeekHome: (day, who) =>
+        set((s) => {
+          const weekHome = s.weekHome.slice();
+          weekHome[day] = who;
+          return { weekHome };
+        }),
+      toggleCheck: (key) => set((s) => ({ checks: { ...s.checks, [key]: !s.checks[key] } })),
+      pushChat: (role, content) =>
+        set((s) => ({ chat: [...s.chat, { role, content }].slice(-16) })),
     }),
     { name: "parvaz-companion", skipHydration: true },
   ),

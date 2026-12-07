@@ -2,17 +2,19 @@
 
 @theme {
   --font-sans: "Vazirmatn", "DejaVu Sans", ui-sans-serif, sans-serif;
-  --color-bg: #f3eee6;
-  --color-surface: #fffdf9;
-  --color-ink: #2a241f;
-  --color-muted: #7d7368;
-  --color-line: #e4dbd0;
-  --color-sage: #4e6d55;
-  --color-sage-soft: #e6f0e5;
-  --color-clay: #c15f3e;
-  --color-clay-soft: #f8ebe4;
-  --radius-xl: 1.35rem;
-  --radius-lg: 1rem;
+  --color-bg: #efe4d4;
+  --color-surface: #fbf6ee;
+  --color-ink: #1e1a16;
+  --color-muted: #74685c;
+  --color-line: #e2d3c2;
+  --color-sage: #243c2e;
+  --color-sage-soft: #d7e4d6;
+  --color-mist: #e7efe4;
+  --color-clay: #a34732;
+  --color-clay-soft: #f6e2d8;
+  --color-sand: #f3eadc;
+  --radius-xl: 1.75rem;
+  --radius-lg: 1.15rem;
 }
 
 @layer base {
@@ -23,21 +25,21 @@
     background: var(--color-bg);
     color: var(--color-ink);
     font-family: var(--font-sans);
-    line-height: 1.55;
+    line-height: 1.6;
   }
   button:not(:disabled),
   [role="button"]:not(:disabled) {
     cursor: pointer;
   }
   ::selection {
-    background: #d7e6d4;
+    background: #d5e3d2;
   }
 }
 
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(6px);
+    transform: translateY(8px);
   }
   to {
     opacity: 1;
@@ -46,7 +48,7 @@
 }
 
 .rise {
-  animation: rise 0.35s ease both;
+  animation: rise 0.4s ease both;
 }
 
 @media (prefers-reduced-motion: reduce) {
